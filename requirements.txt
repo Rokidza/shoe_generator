@@ -1,0 +1,12 @@
+# Initial dependencies; TODO: pin compatible versions after environment setup.
+torch
+torchvision
+numpy
+Pillow
+PyYAML
+matplotlib
+tqdm
+torchmetrics
+lpips
+pytest
+jupyter

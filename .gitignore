@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local environments and IDEs
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# Datasets and generated outputs (preserve directory placeholders)
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/outputs/checkpoints/*
+!/outputs/checkpoints/.gitkeep
+/outputs/samples/*
+!/outputs/samples/.gitkeep
+/outputs/logs/*
+!/outputs/logs/.gitkeep
+*.pt
+*.pth
+*.ckpt
