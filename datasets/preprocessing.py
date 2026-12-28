@@ -60,7 +60,8 @@ def _paired_transform(edges: Image.Image, photo: Image.Image, *, size: int,
         tensors.append(TF.to_tensor(image))
     conditioning, pixels = tensors
     # ControlNet expects the condition in [0, 1]; the SDXL VAE expects [-1, 1].
-    return conditioning, pixels * 2 - 1
+    # Edges2Shoes has black lines on white; invert to white on black, as Canny ControlNets expect.
+    return 1 - conditioning, pixels * 2 - 1
 
 
 def get_transforms(config: dict, split: str) -> PairedTransform:
